@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conexión con TikTok · Lema Publicador</title><link rel="stylesheet" href="estilo.css"></head>
+<body><main>
+<header><div class="marca">lema studio</div><h1>Conexión con TikTok</h1></header>
+<p id="msg">Procesando…</p>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('msg').textContent = p.get('code') ? 'Cuenta autorizada. Ya puedes cerrar esta pestaña.' : (p.get('error') ? 'No se completó la autorización.' : 'Página de retorno de Lema Publicador.');
+</script>
+<footer><a href="index.html">Inicio</a> · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a></footer>
+</main></body></html>
